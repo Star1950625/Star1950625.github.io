@@ -30,4 +30,4 @@ I am an undergraduate student at **Harbin Institute of Technology, Shenzhen (HIT
 
 My research interests include topics in machine learning, artificial intelligence, and software engineering. I enjoy exploring new ideas, building projects, and sharing what I learn through writing.
 
-Feel free to browse my [projects](/projects/) and check out my [blog](/blog/) for notes and thoughts.
+Feel free to browse my [projects](/projects/).
